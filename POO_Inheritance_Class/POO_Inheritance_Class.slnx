@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GeometricFigure.Backend/GeometricFigures.Backend.csproj" Id="2c74816c-4e5e-48e6-9771-d08df88d2c1a" />
+  <Project Path="GeometricFigure.Frontend/GeometricFigures.Frontend.csproj" Id="2a31bcac-d775-4189-a7ea-fd395df9c2dc" />
+</Solution>
